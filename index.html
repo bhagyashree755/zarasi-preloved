@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zarasi Pre-Loved — pre-owned, quality-checked home, café &amp; office pieces</title>
+<meta name="description" content="Zarasi Pre-Loved: a small curated store of pre-owned, quality-checked café equipment, furniture, appliances and more. Pickup in Baner, Pune and Baramati.">
+<meta property="og:title" content="Zarasi Pre-Loved"><meta property="og:description" content="Pre-owned, quality-checked pieces. Make an offer or WhatsApp us.">
+<style>
+:root{--bg:#FAF8F5;--card:#fff;--ink:#2B2622;--mute:#6F665E;--line:#E9E3DB;--accent:#9A5B3C;--accent2:#7C4528;--wa:#1F8F4E}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5;-webkit-text-size-adjust:100%}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+header.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{font-family:Georgia,"Times New Roman",serif;font-size:20px;font-weight:700;letter-spacing:.2px;color:var(--ink);text-decoration:none}
+.logo span{color:var(--accent)}
+.top a.chat{font-size:14px;font-weight:600;color:var(--wa);text-decoration:none;border:1px solid var(--wa);padding:7px 12px;border-radius:999px}
+.hero{padding:32px 0 8px}
+.hero h1{font-family:Georgia,serif;font-size:30px;line-height:1.15;margin:0 0 10px}
+.hero p{margin:0 0 14px;color:var(--mute);max-width:620px;font-size:16px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}.pills span{font-size:13px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 11px;color:var(--mute)}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:18px 0 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.filters::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;font:inherit;font-size:14px;padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.count{color:var(--mute);font-size:13px;margin:2px 0 12px}
+.grid{display:grid;grid-template-columns:1fr;gap:16px;padding-bottom:30px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(60,40,20,.04)}
+.card[hidden]{display:none}
+.media{aspect-ratio:1/1;background:#fff;display:flex;position:relative;border-bottom:1px solid var(--line)}
+.media img{width:100%;height:100%;object-fit:contain;display:block}
+.gal{position:relative}
+.media.track{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.media.track::-webkit-scrollbar{display:none}
+.media.track .slide{flex:0 0 100%;scroll-snap-align:center;position:relative}
+.media.track .slide img{width:100%;height:100%;object-fit:contain;display:block}
+.cap{position:absolute;left:10px;top:10px;font-size:11.5px;font-weight:600;background:rgba(43,38,34,.78);color:#fff;border-radius:999px;padding:3px 9px}
+.dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:6px}
+.dots button{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:#D8CFC4;cursor:pointer}
+.dots button.on{background:var(--accent)}
+.swipe{position:absolute;top:10px;right:10px;font-size:11.5px;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:var(--mute)}
+.media.ph{flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#9B8E80;font-size:14px;background:repeating-linear-gradient(135deg,#F4F0EA,#F4F0EA 12px,#F0EBE3 12px,#F0EBE3 24px)}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.badges{display:flex;gap:6px;flex-wrap:wrap}
+.badge{font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:999px;letter-spacing:.2px}
+.badge.neg{background:#E8F3EA;color:#256B3C}.badge.set{background:#F6EBDD;color:#8A5A2B}.badge.cat{background:#F3F0EB;color:var(--mute);font-weight:500}
+.card h3{margin:2px 0 0;font-size:18px;line-height:1.25}
+.price{font-size:22px;font-weight:700;color:var(--accent2)}
+.desc{margin:0;color:#4a423b;font-size:14.5px}.loc{margin:0;color:var(--mute);font-size:13.5px}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto;padding-top:10px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;text-align:center}
+.btn.primary{background:var(--accent);color:#fff}.btn.primary:active{background:var(--accent2)}
+.btn.wa{background:#fff;color:var(--wa);border:1.5px solid var(--wa)}
+section.block{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:32px 0}
+section.block h2{font-family:Georgia,serif;font-size:24px;margin:0 0 14px}
+.policy{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.policy li{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px}
+.policy b{display:block;margin-bottom:2px}
+form{display:grid;gap:14px;max-width:560px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,select,textarea{font:inherit;font-size:16px;padding:12px;border:1px solid #D8D0C6;border-radius:10px;background:#fff;color:var(--ink);width:100%}
+textarea{min-height:90px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+button.submit{font:inherit;font-weight:700;font-size:16px;min-height:50px;border:0;border-radius:12px;background:var(--accent);color:#fff;cursor:pointer}
+.hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+.note{font-size:13px;color:var(--mute);margin:0}
+footer{padding:26px 0 40px;color:var(--mute);font-size:13.5px;text-align:center}
+@media(min-width:620px){.grid{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:40px}.policy{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.grid{grid-template-columns:repeat(3,1fr)}}
+</style></head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="#top">Zarasi <span>Pre-Loved</span></a><a class="chat" href="https://wa.me/919834619720" target="_blank" rel="noopener">WhatsApp us</a></div></header>
+<main id="top">
+<div class="wrap">
+ <section class="hero">
+  <h1>Pre-owned pieces, quality-checked and fairly priced.</h1>
+  <p>A small curated store of café equipment, furniture, appliances and everyday essentials. Browse, then tap “Make an offer” or “WhatsApp” to message me directly.</p>
+  <div class="pills"><span>Pre-owned, quality-checked</span><span>Baner, Pune</span><span>Baramati</span><span>Pickup only</span></div>
+ </section>
+ <nav class="filters" aria-label="Categories"><button class="chip active" data-f="all">All</button><button class="chip" data-f="Kitchen &amp; Café Equipment">Kitchen &amp; Café Equipment</button><button class="chip" data-f="Furniture">Furniture</button><button class="chip" data-f="Appliances">Appliances</button><button class="chip" data-f="Fitness &amp; Outdoor">Fitness &amp; Outdoor</button><button class="chip" data-f="Office &amp; Study">Office &amp; Study</button></nav>
+ <div class="count" id="count">Showing 17 items</div>
+ <div class="grid" id="grid">
+<article class="card" data-cat="Kitchen &amp; Café Equipment" id="cafe-salad-counter">
+ <div class="media"><img src="salad-counter.jpg" alt="Refrigerated salad counter with 3-door deep fridge" loading="lazy"></div>
+ <div class="body">
+  <div class="badges"><span class="badge neg">Negotiable</span><span class="badge cat">Kitchen &amp; Café Equipment</span></div>
+  <h3>Refrigerated salad counter with 3-door deep fridge</h3>
+  <div class="price">₹1,25,000</div>
+  <p class="desc">Custom-built German stainless steel. 3-door deep under-counter fridge, about 10 GN pan wells with lids, storage and upper steel shelving. Used about 4 months. Walkthrough video available on request.</p>
+  <p class="loc">📍 Baner, Pune · pickup only</p>
+  <div class="btns"><a class="btn primary" href="https://wa.me/919834619720?text=Hi%2C%20I%27d%20like%20to%20make%20an%20offer%20on%20Refrigerated%20salad%20counter%20with%203-door%20deep%20fridge%20%28listed%20at%20%E2%82%B91%2C25%2C000%29%20from%20Zarasi%20Pre-Loved.%20My%20offer%3A%20%E2%82%B9___.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">Make an offer</a><a class="btn wa" href="https://wa.me/919834619720?text=Hi%2C%20I%27m%20interested%20in%20Refrigerated%20salad%20counter%20with%203-door%20deep%20fridge%20%28%E2%82%B91%2C25%2C000%29%20from%20Zarasi%20Pre-Loved.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">WhatsApp</a></div>
+ </div></article>
+<article class="card" data-cat="Kitchen &amp; Café Equipment" id="cafe-gas-counter">
+ <div class="media"><img src="gas-counter.jpg" alt="Commercial 2-burner gas counter with upper rack" loading="lazy"></div>
+ <div class="body">
+  <div class="badges"><span class="badge neg">Negotiable</span><span class="badge cat">Kitchen &amp; Café Equipment</span></div>
+  <h3>Commercial 2-burner gas counter with upper rack</h3>
+  <div class="price">₹50,000</div>
+  <p class="desc">Custom-built German stainless steel. 2-burner gas counter with bottom shelf and upper storage rack. Used about 4 months. Walkthrough video available on request.</p>
+  <p class="loc">📍 Baner, Pune · pickup only</p>
+  <div class="btns"><a class="btn primary" href="https://wa.me/919834619720?text=Hi%2C%20I%27d%20like%20to%20make%20an%20offer%20on%20Commercial%202-burner%20gas%20counter%20with%20upper%20rack%20%28listed%20at%20%E2%82%B950%2C000%29%20from%20Zarasi%20Pre-Loved.%20My%20offer%3A%20%E2%82%B9___.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">Make an offer</a><a class="btn wa" href="https://wa.me/919834619720?text=Hi%2C%20I%27m%20interested%20in%20Commercial%202-burner%20gas%20counter%20with%20upper%20rack%20%28%E2%82%B950%2C000%29%20from%20Zarasi%20Pre-Loved.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">WhatsApp</a></div>
+ </div></article>
+<article class="card" data-cat="Kitchen &amp; Café Equipment" id="cafe-counter-set">
+ <div class="media"><img src="counter-set.jpg" alt="Premium café counter set (both counters)" loading="lazy"></div>
+ <div class="body">
+  <div class="badges"><span class="badge neg">Negotiable</span><span class="badge set">Best value: the set</span><span class="badge cat">Kitchen &amp; Café Equipment</span></div>
+  <h3>Premium café counter set (both counters)</h3>
+  <div class="price">₹1,75,000</div>
+  <p class="desc">Both counters above together: the refrigerated salad counter and the 2-burner gas counter. Custom-built German stainless steel, used about 4 months. Walkthrough video available on request.</p>
+  <p class="loc">📍 Baner, Pune · pickup only</p>
+  <div class="btns"><a class="btn primary" href="https://wa.me/919834619720?text=Hi%2C%20I%27d%20like%20to%20make%20an%20offer%20on%20Premium%20caf%C3%A9%20counter%20set%20%28both%20counters%29%20%28listed%20at%20%E2%82%B91%2C75%2C000%29%20from%20Zarasi%20Pre-Loved.%20My%20offer%3A%20%E2%82%B9___.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">Make an offer</a><a class="btn wa" href="https://wa.me/919834619720?text=Hi%2C%20I%27m%20interested%20in%20Premium%20caf%C3%A9%20counter%20set%20%28both%20counters%29%20%28%E2%82%B91%2C75%2C000%29%20from%20Zarasi%20Pre-Loved.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">WhatsApp</a></div>
+ </div></article>
+<article class="card" data-cat="Fitness &amp; Outdoor" id="tata-contino-ecycle">
+ <div class="gal"><div class="media track"><div class="slide"><img src="ecycle-purchase.jpg" alt="Tata Stryder Contino e-cycle, photo 1" loading="lazy"><span class="cap">Photo at purchase, Jan 2025</span></div><div class="slide"><img src="ecycle-current.jpg" alt="Tata Stryder Contino e-cycle, photo 2" loading="lazy"><span class="cap">Current</span></div></div><div class="dots"><button type="button" aria-label="Photo 1" class="on"></button><button type="button" aria-label="Photo 2"></button></div><span class="swipe">2 photos · swipe</span></div>
+ <div class="body">
+  <div class="badges"><span class="badge neg">Negotiable</span><span class="badge cat">Fitness &amp; Outdoor</span></div>
+  <h3>Tata Stryder Contino e-cycle</h3>
+  <div class="price">₹42,000</div>
+  <p class="desc">Tata Stryder Contino electric cycle with Vector tyres, disc brakes, front suspension, LCD display and frame-mounted battery. The first photo was taken at purchase (Jan 2025); swipe for how it looks now.</p>
+  <p class="loc">📍 Baramati · pickup only</p>
+  <div class="btns"><a class="btn primary" href="https://wa.me/919834619720?text=Hi%2C%20I%27d%20like%20to%20make%20an%20offer%20on%20Tata%20Stryder%20Contino%20e-cycle%20%28listed%20at%20%E2%82%B942%2C000%29%20from%20Zarasi%20Pre-Loved.%20My%20offer%3A%20%E2%82%B9___.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">Make an offer</a><a class="btn wa" href="https://wa.me/919834619720?text=Hi%2C%20I%27m%20interested%20in%20Tata%20Stryder%20Contino%20e-cycle%20%28%E2%82%B942%2C000%29%20from%20Zarasi%20Pre-Loved.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">WhatsApp</a></div>
+ </div></article>
+<article class="card" data-cat="Appliances" id="samsung-inverter-fridge">
+ <div class="gal"><div class="media track"><div class="slide"><img src="fridge-inside.jpg" alt="Samsung 253 L frost-free double-door fridge, photo 1" loading="lazy"></div><div class="slide"><img src="fridge-front.jpg" alt="Samsung 253 L frost-free double-door fridge, photo 2" loading="lazy"></div><div class="slide"><img src="fridge-label.jpg" alt="Samsung 253 L frost-free double-door fridge, photo 3" loading="lazy"></div></div><div class="dots"><button type="button" aria-label="Photo 1" class="on"></button><button type="button" aria-label="Photo 2"></button><button type="button" aria-label="Photo 3"></button></div><span class="swipe">3 photos · swipe</span></div>
+ <div class="body">
+  <div class="badges"><span class="badge neg">Negotiable</span><span class="badge cat">Appliances</span></div>
+  <h3>Samsung 253 L frost-free double-door fridge</h3>
+  <div class="price">₹20,000</div>
+  <p class="desc">Samsung RT28T3042S8/NL, 2022 (as printed on its energy label). Frost free, Digital Inverter, 253 L gross / 234 L storage, 2-star energy label (243 units per year). Main photo shows the empty interior with the doors open; swipe for the front and the label.</p>
+  <p class="loc">📍 Baramati · pickup only</p>
+  <div class="btns"><a class="btn primary" href="https://wa.me/919834619720?text=Hi%2C%20I%27d%20like%20to%20make%20an%20offer%20on%20Samsung%20253%20L%20frost-free%20double-door%20fridge%20%28listed%20at%20%E2%82%B920%2C000%29%20from%20Zarasi%20Pre-Loved.%20My%20offer%3A%20%E2%82%B9___.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">Make an offer</a><a class="btn wa" href="https://wa.me/919834619720?text=Hi%2C%20I%27m%20interested%20in%20Samsung%20253%20L%20frost-free%20double-door%20fridge%20%28%E2%82%B920%2C000%29%20from%20Zarasi%20Pre-Loved.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">WhatsApp</a></div>
+ </div></article>
+<article class="card" data-cat="Appliances" id="top-load-washing-machine">
+ <div class="media"><img src="washing-machine.jpg" alt="Samsung top-load fully automatic washing machine" loading="lazy"></div>
+ <div class="body">
+  <div class="badges"><span class="badge neg">Negotiable</span><span class="badge cat">Appliances</span></div>
+  <h3>Samsung top-load fully automatic washing machine</h3>
+  <div class="price">₹15,000</div>
+  <p class="desc">Samsung top-load fully automatic washing machine. Comes with wheeled trolley stand. The sticker on it reads 3-year warranty / 12-year motor warranty from the original purchase; please don&#x27;t assume any warranty is still valid. A bin hid part of the lower corner in the photo.</p>
+  <p class="loc">📍 Baramati · pickup only</p>
+  <div class="btns"><a class="btn primary" href="https://wa.me/919834619720?text=Hi%2C%20I%27d%20like%20to%20make%20an%20offer%20on%20Samsung%20top-load%20fully%20automatic%20washing%20machine%20%28listed%20at%20%E2%82%B915%2C000%29%20from%20Zarasi%20Pre-Loved.%20My%20offer%3A%20%E2%82%B9___.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">Make an offer</a><a class="btn wa" href="https://wa.me/919834619720?text=Hi%2C%20I%27m%20interested%20in%20Samsung%20top-load%20fully%20automatic%20washing%20machine%20%28%E2%82%B915%2C000%29%20from%20Zarasi%20Pre-Loved.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">WhatsApp</a></div>
+ </div></article>
+<article class="card" data-cat="Appliances" id="gas-stove-3-burner">
+ <div class="media"><img src="gas-stove.jpg" alt="3-burner gas stove" loading="lazy"></div>
+ <div class="body">
+  <div class="badges"><span class="badge neg">Negotiable</span><span class="badge cat">Appliances</span></div>
+  <h3>3-burner gas stove</h3>
+  <div class="price">₹2,200</div>
+  <p class="desc">Pre-owned 3-burner gas stove. The photo was taken while in use and is a little blurry, so a clearer one is available on request.</p>
+  <p class="loc">📍 Baramati · pickup only</p>
+  <div class="btns"><a class="btn primary" href="https://wa.me/919834619720?text=Hi%2C%20I%27d%20like%20to%20make%20an%20offer%20on%203-burner%20gas%20stove%20%28listed%20at%20%E2%82%B92%2C200%29%20from%20Zarasi%20Pre-Loved.%20My%20offer%3A%20%E2%82%B9___.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">Make an offer</a><a class="btn wa" href="https://wa.me/919834619720?text=Hi%2C%20I%27m%20interested%20in%203-burner%20gas%20stove%20%28%E2%82%B92%2C200%29%20from%20Zarasi%20Pre-Loved.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">WhatsApp</a></div>
+ </div></article>
+<article class="card" data-cat="Furniture" id="glass-dining-table">
+ <div class="media"><img src="glass-table.jpg" alt="Glass dining table" loading="lazy"></div>
+ <div class="body">
+  <div class="badges"><span class="badge neg">Negotiable</span><span class="badge cat">Furniture</span></div>
+  <h3>Glass dining table</h3>
+  <div class="price">₹5,000</div>
+  <p class="desc">Glass-top dining table with wooden legs.</p>
+  <p class="loc">📍 Baramati · pickup only</p>
+  <div class="btns"><a class="btn primary" href="https://wa.me/919834619720?text=Hi%2C%20I%27d%20like%20to%20make%20an%20offer%20on%20Glass%20dining%20table%20%28listed%20at%20%E2%82%B95%2C000%29%20from%20Zarasi%20Pre-Loved.%20My%20offer%3A%20%E2%82%B9___.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">Make an offer</a><a class="btn wa" href="https://wa.me/919834619720?text=Hi%2C%20I%27m%20interested%20in%20Glass%20dining%20table%20%28%E2%82%B95%2C000%29%20from%20Zarasi%20Pre-Loved.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">WhatsApp</a></div>
+ </div></article>
+<article class="card" data-cat="Furniture" id="tv-counter">
+ <div class="media"><img src="tv-counter.jpg" alt="TV counter" loading="lazy"></div>
+ <div class="body">
+  <div class="badges"><span class="badge neg">Negotiable</span><span class="badge cat">Furniture</span></div>
+  <h3>TV counter</h3>
+  <div class="price">₹5,500</div>
+  <p class="desc">Orange and yellow TV counter with glass-door storage.</p>
+  <p class="loc">📍 Baramati · pickup only</p>
+  <div class="btns"><a class="btn primary" href="https://wa.me/919834619720?text=Hi%2C%20I%27d%20like%20to%20make%20an%20offer%20on%20TV%20counter%20%28listed%20at%20%E2%82%B95%2C500%29%20from%20Zarasi%20Pre-Loved.%20My%20offer%3A%20%E2%82%B9___.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">Make an offer</a><a class="btn wa" href="https://wa.me/919834619720?text=Hi%2C%20I%27m%20interested%20in%20TV%20counter%20%28%E2%82%B95%2C500%29%20from%20Zarasi%20Pre-Loved.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">WhatsApp</a></div>
+ </div></article>
+<article class="card" data-cat="Furniture" id="white-counter">
+ <div class="media"><img src="white-desk.jpg" alt="White computer desk with hutch, drawer &amp; cabinet" loading="lazy"></div>
+ <div class="body">
+  <div class="badges"><span class="badge neg">Negotiable</span><span class="badge cat">Furniture</span></div>
+  <h3>White computer desk with hutch, drawer &amp; cabinet</h3>
+  <div class="price">₹5,500</div>
+  <p class="desc">White computer/study desk with a hutch shelf, pull-out keyboard tray, lockable drawer and cabinet door. The small picture frame and jar on the shelf are decor and not included.</p>
+  <p class="loc">📍 Baramati · pickup only</p>
+  <div class="btns"><a class="btn primary" href="https://wa.me/919834619720?text=Hi%2C%20I%27d%20like%20to%20make%20an%20offer%20on%20White%20computer%20desk%20with%20hutch%2C%20drawer%20%26%20cabinet%20%28listed%20at%20%E2%82%B95%2C500%29%20from%20Zarasi%20Pre-Loved.%20My%20offer%3A%20%E2%82%B9___.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">Make an offer</a><a class="btn wa" href="https://wa.me/919834619720?text=Hi%2C%20I%27m%20interested%20in%20White%20computer%20desk%20with%20hutch%2C%20drawer%20%26%20cabinet%20%28%E2%82%B95%2C500%29%20from%20Zarasi%20Pre-Loved.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">WhatsApp</a></div>
+ </div></article>
+<article class="card" data-cat="Furniture" id="balcony-swing">
+ <div class="media"><img src="swing.jpg" alt="Balcony swing" loading="lazy"></div>
+ <div class="body">
+  <div class="badges"><span class="badge neg">Negotiable</span><span class="badge cat">Furniture</span></div>
+  <h3>Balcony swing</h3>
+  <div class="price">₹3,500</div>
+  <p class="desc">Maroon cushioned hanging chair swing with rope strings, a steel spreader bar and a spring hook.</p>
+  <p class="loc">📍 Baramati · pickup only</p>
+  <div class="btns"><a class="btn primary" href="https://wa.me/919834619720?text=Hi%2C%20I%27d%20like%20to%20make%20an%20offer%20on%20Balcony%20swing%20%28listed%20at%20%E2%82%B93%2C500%29%20from%20Zarasi%20Pre-Loved.%20My%20offer%3A%20%E2%82%B9___.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">Make an offer</a><a class="btn wa" href="https://wa.me/919834619720?text=Hi%2C%20I%27m%20interested%20in%20Balcony%20swing%20%28%E2%82%B93%2C500%29%20from%20Zarasi%20Pre-Loved.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">WhatsApp</a></div>
+ </div></article>
+<article class="card" data-cat="Furniture" id="single-bed-storage">
+ <div class="media"><img src="bed.jpg" alt="Single bed with storage + mattress" loading="lazy"></div>
+ <div class="body">
+  <div class="badges"><span class="badge neg">Negotiable</span><span class="badge cat">Furniture</span></div>
+  <h3>Single bed with storage + mattress</h3>
+  <div class="price">₹4,000</div>
+  <p class="desc">Single bed with lift-up storage, sold with the mattress. Photo shows the storage lid open.</p>
+  <p class="loc">📍 Baramati · pickup only</p>
+  <div class="btns"><a class="btn primary" href="https://wa.me/919834619720?text=Hi%2C%20I%27d%20like%20to%20make%20an%20offer%20on%20Single%20bed%20with%20storage%20%2B%20mattress%20%28listed%20at%20%E2%82%B94%2C000%29%20from%20Zarasi%20Pre-Loved.%20My%20offer%3A%20%E2%82%B9___.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">Make an offer</a><a class="btn wa" href="https://wa.me/919834619720?text=Hi%2C%20I%27m%20interested%20in%20Single%20bed%20with%20storage%20%2B%20mattress%20%28%E2%82%B94%2C000%29%20from%20Zarasi%20Pre-Loved.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">WhatsApp</a></div>
+ </div></article>
+<article class="card" data-cat="Furniture" id="table-lamps">
+ <div class="gal"><div class="media track"><div class="slide"><img src="lamp-boxed.jpg" alt="Oriflame Amber Rose table lamp, photo 1" loading="lazy"><span class="cap">Actual item (photographed in its original box)</span></div><div class="slide"><img src="lamp-oriflame-official.jpg" alt="Oriflame Amber Rose table lamp, photo 2" loading="lazy"><span class="cap">Official Oriflame product photo</span></div></div><div class="dots"><button type="button" aria-label="Photo 1" class="on"></button><button type="button" aria-label="Photo 2"></button></div><span class="swipe">2 photos · swipe</span></div>
+ <div class="body">
+  <div class="badges"><span class="badge cat">Furniture</span></div>
+  <h3>Oriflame Amber Rose table lamp</h3>
+  <div class="price">₹500</div>
+  <p class="desc">Oriflame Amber Rose Table Lamp (product 137298), 15 x 15 x 26 cm. Pre-owned, quality-checked, working. MRP ₹2,999 when new.</p>
+  <p class="loc">📍 Baramati · pickup only</p>
+  <div class="btns"><a class="btn primary" href="https://wa.me/919834619720?text=Hi%2C%20I%27d%20like%20to%20make%20an%20offer%20on%20Oriflame%20Amber%20Rose%20table%20lamp%20%28listed%20at%20%E2%82%B9500%29%20from%20Zarasi%20Pre-Loved.%20My%20offer%3A%20%E2%82%B9___.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">Make an offer</a><a class="btn wa" href="https://wa.me/919834619720?text=Hi%2C%20I%27m%20interested%20in%20Oriflame%20Amber%20Rose%20table%20lamp%20%28%E2%82%B9500%29%20from%20Zarasi%20Pre-Loved.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">WhatsApp</a></div>
+ </div></article>
+<article class="card" data-cat="Office &amp; Study" id="office-chair">
+ <div class="media"><img src="office-chair.jpg" alt="Office chair" loading="lazy"></div>
+ <div class="body">
+  <div class="badges"><span class="badge neg">Negotiable</span><span class="badge cat">Office &amp; Study</span></div>
+  <h3>Office chair</h3>
+  <div class="price">₹2,000</div>
+  <p class="desc">Mesh-back office chair with armrests, on wheels.</p>
+  <p class="loc">📍 Baramati · pickup only</p>
+  <div class="btns"><a class="btn primary" href="https://wa.me/919834619720?text=Hi%2C%20I%27d%20like%20to%20make%20an%20offer%20on%20Office%20chair%20%28listed%20at%20%E2%82%B92%2C000%29%20from%20Zarasi%20Pre-Loved.%20My%20offer%3A%20%E2%82%B9___.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">Make an offer</a><a class="btn wa" href="https://wa.me/919834619720?text=Hi%2C%20I%27m%20interested%20in%20Office%20chair%20%28%E2%82%B92%2C000%29%20from%20Zarasi%20Pre-Loved.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">WhatsApp</a></div>
+ </div></article>
+<article class="card" data-cat="Office &amp; Study" id="laptop-table">
+ <div class="media"><img src="laptop-table.jpg" alt="Laptop table" loading="lazy"><span class="cap">Laptop &amp; accessories not included</span></div>
+ <div class="body">
+  <div class="badges"><span class="badge neg">Negotiable</span><span class="badge cat">Office &amp; Study</span></div>
+  <h3>Laptop table</h3>
+  <div class="price">₹2,000</div>
+  <p class="desc">White folding laptop table with a small riser shelf. The laptop, keyboard, mouse, bottle and remote in the photo are not included.</p>
+  <p class="loc">📍 Baramati · pickup only</p>
+  <div class="btns"><a class="btn primary" href="https://wa.me/919834619720?text=Hi%2C%20I%27d%20like%20to%20make%20an%20offer%20on%20Laptop%20table%20%28listed%20at%20%E2%82%B92%2C000%29%20from%20Zarasi%20Pre-Loved.%20My%20offer%3A%20%E2%82%B9___.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">Make an offer</a><a class="btn wa" href="https://wa.me/919834619720?text=Hi%2C%20I%27m%20interested%20in%20Laptop%20table%20%28%E2%82%B92%2C000%29%20from%20Zarasi%20Pre-Loved.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">WhatsApp</a></div>
+ </div></article>
+<article class="card" data-cat="Office &amp; Study" id="blue-board">
+ <div class="media"><img src="blue-board.jpg" alt="Blue felt pin board / notice board (no stand)" loading="lazy"><span class="cap">Photo retouched: surface lint removed</span></div>
+ <div class="body">
+  <div class="badges"><span class="badge cat">Office &amp; Study</span></div>
+  <h3>Blue felt pin board / notice board (no stand)</h3>
+  <div class="price">₹1,000</div>
+  <p class="desc">Pre-owned blue felt pin board with aluminium frame and black corners. Wall-mountable, no stand included.</p>
+  <p class="loc">📍 Baramati · pickup only</p>
+  <div class="btns"><a class="btn primary" href="https://wa.me/919834619720?text=Hi%2C%20I%27d%20like%20to%20make%20an%20offer%20on%20Blue%20felt%20pin%20board%20%2F%20notice%20board%20%28no%20stand%29%20%28listed%20at%20%E2%82%B91%2C000%29%20from%20Zarasi%20Pre-Loved.%20My%20offer%3A%20%E2%82%B9___.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">Make an offer</a><a class="btn wa" href="https://wa.me/919834619720?text=Hi%2C%20I%27m%20interested%20in%20Blue%20felt%20pin%20board%20%2F%20notice%20board%20%28no%20stand%29%20%28%E2%82%B91%2C000%29%20from%20Zarasi%20Pre-Loved.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">WhatsApp</a></div>
+ </div></article>
+<article class="card" data-cat="Fitness &amp; Outdoor" id="gym-cycle">
+ <div class="media"><img src="gym-cycle-reach.jpg" alt="Reach air bike (exercise cycle) with backrest &amp; twister" loading="lazy"></div>
+ <div class="body">
+  <div class="badges"><span class="badge neg">Negotiable</span><span class="badge cat">Fitness &amp; Outdoor</span></div>
+  <h3>Reach air bike (exercise cycle) with backrest &amp; twister</h3>
+  <div class="price">₹5,500</div>
+  <p class="desc">REACH air bike (exercise cycle) with fan wheel, display console, backrest seat and an attached twister disc.</p>
+  <p class="loc">📍 Baramati · pickup only</p>
+  <div class="btns"><a class="btn primary" href="https://wa.me/919834619720?text=Hi%2C%20I%27d%20like%20to%20make%20an%20offer%20on%20Reach%20air%20bike%20%28exercise%20cycle%29%20with%20backrest%20%26%20twister%20%28listed%20at%20%E2%82%B95%2C500%29%20from%20Zarasi%20Pre-Loved.%20My%20offer%3A%20%E2%82%B9___.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">Make an offer</a><a class="btn wa" href="https://wa.me/919834619720?text=Hi%2C%20I%27m%20interested%20in%20Reach%20air%20bike%20%28exercise%20cycle%29%20with%20backrest%20%26%20twister%20%28%E2%82%B95%2C500%29%20from%20Zarasi%20Pre-Loved.%20I%20can%20pick%20up%20on%20___." target="_blank" rel="noopener">WhatsApp</a></div>
+ </div></article>
+ </div>
+</div>
+<section class="block" id="policy"><div class="wrap">
+ <h2>Store policy</h2>
+ <ul class="policy">
+  <li><b>Pickup only</b>The buyer arranges transport.</li>
+  <li><b>Fixed prices</b>Prices are fixed unless an item is marked “Negotiable”.</li>
+  <li><b>Holding an item</b>Items are held only with a UPI advance.</li>
+  <li><b>Viewing by appointment</b>Viewing is arranged after you send an offer on WhatsApp.</li>
+  <li><b>Sold as seen</b>All items are pre-owned and sold as seen.</li>
+ </ul>
+</div></section>
+
+</main>
+<footer><div class="wrap">Zarasi Pre-Loved · Baner, Pune &amp; Baramati · Pickup only · Items are pre-owned and sold as seen.</div></footer>
+<script>
+(function(){
+ var chips=document.querySelectorAll('.chip'),cards=document.querySelectorAll('.card'),count=document.getElementById('count');
+ chips.forEach(function(c){c.addEventListener('click',function(){
+  chips.forEach(function(x){x.classList.remove('active')});c.classList.add('active');
+  var f=c.getAttribute('data-f'),n=0;
+  cards.forEach(function(k){var show=f==='all'||k.getAttribute('data-cat')===f;k.hidden=!show;if(show)n++});
+  count.textContent='Showing '+n+' item'+(n===1?'':'s');
+ })});
+ document.querySelectorAll('.gal').forEach(function(g){
+  var tr=g.querySelector('.track'),ds=g.querySelectorAll('.dots button');
+  ds.forEach(function(b,i){b.addEventListener('click',function(){tr.scrollTo({left:i*tr.clientWidth,behavior:'smooth'})})});
+  tr.addEventListener('scroll',function(){var i=Math.round(tr.scrollLeft/tr.clientWidth);ds.forEach(function(b,j){b.classList.toggle('on',i===j)})},{passive:true});
+ });
+})();
+</script>
+</body></html>
